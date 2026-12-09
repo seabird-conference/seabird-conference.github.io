@@ -36,9 +36,9 @@ This conference is proudly hosted by the [Polar Ecology Group](https://polarecol
 ## Hosted by
 <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:3rem; margin:2rem 0;">
   <a href="https://ug.edu.pl/en" title="University of Gdańsk">
-    <img src="/images/UG_logo_RGB_pionowy_pozytyw_EN.png" alt="University of Gdańsk" style="height:140px; width:auto;">
+    <img src="/images/UG_logo_RGB_pionowy_pozytyw_EN.png" alt="University of Gdańsk" style="height:180px; width:auto;">
   </a>
-  <a title="Faculty of Biology, University of Gdańsk">
+  <a  title="Faculty of Biology, University of Gdańsk">
     <img src="/images/wydzial_biologii-logo-zielone-EN.png" alt="Faculty of Biology, University of Gdańsk" style="height:140px; width:auto;">
   </a>
 </div>
