@@ -34,13 +34,11 @@ This conference is proudly hosted by the [Polar Ecology Group](https://polarecol
 - Katarzyna Wojczulanis-Jakubas, University of Gdansk, Poland
 
 ## Hosted by
-
 <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:3rem; margin:2rem 0;">
   <a href="https://ug.edu.pl/en" title="University of Gdańsk">
-    <img src="/assets/images/UG_logo_RGB_pionowy_pozytyw_EN.png" alt="University of Gdańsk" style="height:140px; width:auto;">
+    <img src="/images/UG_logo_RGB_pionowy_pozytyw_EN.png" alt="University of Gdańsk" style="height:140px; width:auto;">
   </a>
-  <a href="https://biol.ug.edu.pl/en" title="Faculty of Biology, University of Gdańsk">
-    <img src="/assets/images/wydzial_biologii-logo-zielone-EN.png" alt="Faculty of Biology, University of Gdańsk" style="height:140px; width:auto;">
+  <a title="Faculty of Biology, University of Gdańsk">
+    <img src="/images/wydzial_biologii-logo-zielone-EN.png" alt="Faculty of Biology, University of Gdańsk" style="height:140px; width:auto;">
   </a>
 </div>
-
